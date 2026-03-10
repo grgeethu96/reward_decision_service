@@ -2,7 +2,6 @@ import time
 
 idem_cache = {}
 cac_cache = {}
-
 TTL = 60 * 60 * 24
 
 def get_idem(key):
